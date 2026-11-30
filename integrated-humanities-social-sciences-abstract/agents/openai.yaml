@@ -1,0 +1,4 @@
+interface:
+  display_name: Integrated Humanities and Social Sciences Abstract
+  short_description: Diagnose and generate Chinese humanities and social sciences abstracts using the two-journal corpus
+  default_prompt: 请先判断我的研究属于哪类，再参照两刊摘要结构改写或生成摘要，并列出仍需补充的真实研究信息。
